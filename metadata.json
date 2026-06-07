@@ -1,0 +1,6 @@
+{
+  "name": "OAS KKU Public Relations Dashboard",
+  "description": "Interactive public relations dashboard for KKU Office of Academic Services with filters, metrics, charts, and public publications table.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
